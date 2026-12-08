@@ -11,8 +11,10 @@ And I love coffee. I like trying different brewing methods and techniques.
 **Work**
 - [Pintu](https://github.com/Crazon55/pintu-video-tool) - makes 12 videos from one clip
 - [Company dashboard](https://github.com/Crazon55/View-tracker-) - replaced 5 tools we were using
-- [Payout tracker](https://github.com/Crazon55/Memed-tracker) - pays creators based on their views ([demo](https://memed-tracker.vercel.app))
 - [Portfolio](https://krishnakoushik.in/portfolio) - everything else I've worked on
+
+**Assignment**
+- [Payout tracker](https://github.com/Crazon55/Memed-tracker) - pays creators based on their views. I built it as an assignment for a company ([demo](https://memed-tracker.vercel.app))
 
 **Games**
 - [AngerFlap](https://github.com/Crazon55/AngerFlap) - a Flappy Bird style game made in Unity
